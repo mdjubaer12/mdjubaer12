@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Jubaer Rahman!
 
-Welcome to my GitHub! I'm a passionate **Data Scientist** and **Machine Learning Enthusiast** who loves to explore the intersections of **Data Science**, **Machine Learning**, **Computer Vision**, and **Data Analysis**. I'm skilled at transforming data into actionable insights and building intelligent models to solve real-world problems. 🚀
+Welcome to my GitHub! I'm a passionate **Data Scientist** and **Machine Learning Enthusiast** who loves to explore the intersections of **Data Science**, **Natural Language Processing**, **Machine Learning**, **Computer Vision**, and **Data Analysis**. I'm skilled at transforming data into actionable insights and building intelligent models to solve real-world problems. 🚀
 
 ## 👨‍💻 What I Do:
 - 📊 **Data Analysis**: Skilled in extracting meaningful insights from complex datasets using tools like **Python**, **SQL**, and **Power BI**.
