@@ -12,7 +12,7 @@
   <a href="mailto:jubaerr27@gmail.com"><img src="assets/link-email.svg" height="34" alt="Email"></a>
 </p>
 
-My research examines how well medical imaging models generalize to new patients, scanners and hospitals. I currently work as a remote researcher in the [lab of Professor Ulas Bagci](https://bagcilab.com/) at Northwestern University, Chicago, IL, USA.
+My research examines how well medical imaging models generalize to new patients, scanners and hospitals. I currently work as a remote researcher in the [lab of Professor Ulas Bagci](https://bagcilab.com/).
 
 ## Ongoing research
 
