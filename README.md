@@ -1,38 +1,88 @@
-# 👋 Hi, I'm Jubaer Rahman!
+<a href="https://mdjubaer12.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Md Jubaer Rahman, Medical Image Analysis and Clinical AI Researcher">
+  </picture>
+</a>
 
-Welcome to my GitHub! I'm a passionate **Data Scientist** and **Machine Learning Enthusiast** who loves to explore the intersections of **Data Science**, **Natural Language Processing**, **Machine Learning**, **Computer Vision**, and **Data Analysis**. I'm skilled at transforming data into actionable insights and building intelligent models to solve real-world problems. 🚀
+<p>
+  <a href="https://mdjubaer12.github.io"><img src="assets/link-website.svg" height="34" alt="Website"></a>
+  <a href="https://scholar.google.com/citations?user=bSi8hSQAAAAJ&hl=en"><img src="assets/link-scholar.svg" height="34" alt="Google Scholar"></a>
+  <a href="https://www.linkedin.com/in/jubaer-rahman-a57b96192/"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn"></a>
+  <a href="mailto:jubaerr27@gmail.com"><img src="assets/link-email.svg" height="34" alt="Email"></a>
+</p>
 
-## 👨‍💻 What I Do:
-- 📊 **Data Analysis**: Skilled in extracting meaningful insights from complex datasets using tools like **Python**, **SQL**, and **Power BI**.
-- 🧠 **Machine Learning & Deep Learning**: Expertise in **Supervised**, **Unsupervised**, and **Deep Learning** models using **TensorFlow**, **Keras**, and **Scikit-learn**.
-- 👁️ **Computer Vision**: Experience working with **CNNs**, **RNNs**, and advanced neural network architectures.
-- 📈 **Data Visualization**: Proficient with **Power BI**, **Looker Studio**, **Qlik Sense**, **Plotly**, **Matplotlib**, and **Seaborn** to create compelling dashboards and visualizations.
-- 🛠️ **Data Engineering**: Hands-on experience with **SQL**, **Snowflake**, **Apache Flink**, and **Airflow** for managing and processing large datasets.
-- ☁️ **Cloud Platforms**: Comfortable working with **Google Cloud**, **AWS**, and **Azure** for cloud-based data solutions.
+My research examines how well medical imaging models generalize to new patients, scanners and hospitals. I currently work as a remote researcher in the [lab of Professor Ulas Bagci](https://bagcilab.com/) at Northwestern University, Chicago, IL, USA.
 
-## 🔥 Projects & Skills:
-- 💻 **Programming Languages**: Python, SQL, C++
-- 📊 **Statistical Analysis**: Descriptive Statistics, Hypothesis Testing, A/B Testing, Time Series Analysis
-- 🔍 **Machine Learning**: Regression, Classification, Clustering, Feature Engineering, Model Evaluation
-- 🧠 **Deep Learning**: Neural Networks (CNNs, RNNs), LSTMs, Large Language Models (LLMs)
-- 🔧 **Tools & Frameworks**: TensorFlow, PyTorch, Keras, Pandas, Numpy, Scikit-learn, Streamlit
-- 🗃️ **Database Management**: MySQL, MongoDB, Snowflake
-- 📈 **Data Visualization**: Power BI, Looker Studio, Qlik Sense, Tableau, Plotly, Seaborn
+## Ongoing research
 
-## 🚀 I'm passionate about:
-- 🏆 Participating in **Hackathons** and **Datathons** to solve challenging problems with data.
-- 🔎 Exploring the latest in **AI**, **Machine Learning**, and **Data Science** technologies.
-- 🤖 Applying **Machine Learning** and **Deep Learning** in practical applications such as **Computer Vision** and **NLP**.
-- 💡 Building data-driven solutions that can make an impact!
+<table>
+  <tr>
+    <th width="50%">3D CBCT</th>
+    <th width="50%">Retinopathy of prematurity</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://mdjubaer12.github.io/projects.html"><img src="assets/3d-cbct.webp" width="380" alt="Illustration: 3D jaws that turn and become see-through, showing separately colored teeth, canals and sinuses"></a></td>
+    <td align="center"><a href="https://mdjubaer12.github.io/projects.html"><img src="assets/retina.webp" width="320" alt="Illustration: infant retina that changes into a map of arteries in red and veins in blue"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">Tooth segmentation, missing tooth detection and morphological measurement in cone-beam CT.</td>
+    <td valign="top">Artery and vein segmentation in infants treated with anti-VEGF injections, to study persistent avascular retina.</td>
+  </tr>
+</table>
 
-## 🔗 Let's Connect:
-- 🌐 **LinkedIn**: [Connect with me](https://www.linkedin.com/in/jubaer-rahman-a57b96192/)
+For my master's thesis, I am creating a Bangladesh-representative fundus image dataset for semi-supervised detection and grading of diabetic retinopathy.
 
+## Code
 
----
-### 🌟 **Fun Fact:**
-When I’m not working with data, I enjoy reading about the latest advancements in AI and exploring new Python libraries. I also love collaborating on exciting projects, so feel free to reach out if you have any ideas! 💡
+Click a project to open it.
 
----
+<details>
+<summary><b>Periapical radiograph classification</b>, Best Paper Award at IEEE ICSPIS 2026</summary>
+<br>
 
-**Let's build something amazing with data!** 💻📈🚀
+Compares pretrained networks on dental X-rays with patient-level splits, and tests the best one across two clinics.
+
+`PyTorch` `TorchXRayVision` `DenseNet` `EfficientNet` `ResNet` `Grad-CAM`
+
+[Repository](https://github.com/mdjubaer12/icspis2026DentIRO) · [Preprint](https://arxiv.org/abs/2609.14703)
+
+</details>
+
+<details>
+<summary><b>GAVE2 challenge</b>, 9th of 247 at MICCAI 2026</summary>
+<br>
+
+Segments retinal arteries and veins in color fundus and fluorescein angiography images, then estimates vascular biomarkers. Team PixelPulse.
+
+`PyTorch` `MONAI` `U-Net` `ConvNeXt` `DINOv3` `Image registration` `Docker`
+
+[Repository](https://github.com/mdjubaer12/MICCAI2026-Challenge-GAVE2)
+
+</details>
+
+<details>
+<summary><b>Dengue classifiers across hospitals</b>, presented at ICCIT 2026</summary>
+<br>
+
+Tests whether classifiers trained on routine blood counts from one hospital still work at another, and recalibrates them when they do not.
+
+`Python` `Calibration` `SHAP` `LIME`
+
+[Repository](https://github.com/mdjubaer12/dengue-recalibration-xai)
+
+</details>
+
+<details>
+<summary><b>BanglaTraffic-18</b>, manuscript submitted</summary>
+<br>
+
+A dataset of 18 vehicle types seen on roads in Bangladesh, with YOLOv8 to v12 trained on it.
+
+`YOLO` `TensorFlow` `Streamlit`
+
+[Repository](https://github.com/mdjubaer12/BanglaTraffic-18) · [Dataset](https://universe.roboflow.com/bd-poribohon/banglatraffic-18)
+
+</details>
+
+All papers are on the [publications page](https://mdjubaer12.github.io/publications.html).
